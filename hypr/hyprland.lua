@@ -27,7 +27,12 @@ hl.monitor({
     position = "1920x380",
     scale    = "1.5",
 })
-
+hl.monitor({
+    output   = "eDP-1",
+    mode     = "1920x1080@60",
+    position = "1920x380",
+    scale    = "1.5",
+})
 hl.workspace_rule({ workspace = "1", monitor = "DP-3", default = true })
 hl.workspace_rule({ workspace = "2", monitor = "HDMI-A-1", default = true })
 ---------------------
@@ -35,9 +40,9 @@ hl.workspace_rule({ workspace = "2", monitor = "HDMI-A-1", default = true })
 ---------------------
 
 -- Set programs that you use
-local terminal    = "tilix"
+local terminal    = "alacritty"
 local fileManager = "nemo"
-local menu        = "hyprlauncher"
+local menu        = "sherlock"
 
 
 -------------------
@@ -51,7 +56,7 @@ local menu        = "hyprlauncher"
 --
 hl.on("hyprland.start", function () 
   hl.exec_cmd("waybar & hyprpaper")
-  hl.exec_cmd("/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
+  hl.exec_cmd("exec swaync")
 end)
 
 
@@ -235,7 +240,7 @@ hl.config({
         sensitivity = -0.7, -- -1.0 - 1.0, 0 means no modification.
         accel_profile = "flat",
         touchpad = {
-            natural_scroll = false,
+            natural_scroll = true,
         },
     },
 })
@@ -262,6 +267,7 @@ local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 
 -- Example binds, see https://wiki.hypr.land/Configuring/Basics/Binds/ for more
 hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd(terminal))
+hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("exec swaync-client -t -sw") )
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("rofi -modi emoji -show emoji -font 'AdwaitaMono Nerd Font 15, Noto Color Emoji 15' ") )
 local closeWindowBind = hl.bind(mainMod .. " + C", hl.dsp.window.close())
 -- closeWindowBind:set_enabled(false)

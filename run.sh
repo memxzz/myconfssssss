@@ -7,6 +7,7 @@ sudo pacman -S yay
 sudo pacman -S nano
 sudo pacman -S hyprpaper
 sudo pacman -S xdg-user-dirs
+sudo pacman -S fastfetch
 
 yay -S sherlock-launcher-bin
 sudo pacman -S nwg-look papirus-icon-theme
@@ -18,11 +19,21 @@ xdg-user-dirs-update
 
 sudo pacman -S flatpak
 sudo pacman -S waybar
+sudo pacman -S swaync
+sudo pacman -S hyprshot
+sudo pacman -S hyprcursor
+sudo pacman -S xdg-desktop-portal-hyprland
+sudo pacman -S quickshell
+sudo pacman -S network-manager-applet
+sudo pacman -S upower
+sudo pacman -S btop network-manager-applet blueman pipeware playerctl pamixer
+####wallpaper
+cp -r background ~/Pictures
 
-#waybar
-sudo pacman -S waybar btop network-manager-applet blueman pavucontrol playerctl pamixer
+
 rm -rf ~/.config/waybar
-cp -r waybar ~/.config/waybar
+rm -rf ~/.config/quickshell
+cp -r quickshell ~/.config/quickshell
 
 #hypr
 rm -rf ~/.config/hypr

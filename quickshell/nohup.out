@@ -1,0 +1,882 @@
+[32m  INFO[0m: Launching config: "/home/gustavo/.config/quickshell/shell.qml"
+[32m  INFO[0m: Shell ID: "8867f7412dd5c84aae18cd4d31e830ec" Path ID "8867f7412dd5c84aae18cd4d31e830ec"
+[32m  INFO[0m: Saving logs to "/run/user/1000/quickshell/by-id/erughvgot/log.qslog"
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Cantidad: 0
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[97m qt.multimedia.ffmpeg[0m: Using Qt multimedia with FFmpeg version n9.0.2 GPL version 3 or later
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: null
+[mp3 @ 0x7f2a69a3c000] Estimating duration from bitrate, this may be inaccurate
+Input #0, mp3, from '':
+  Metadata:
+    encoded_by      : LAME in FL Studio 2025
+    date            : 2026
+  Duration: [34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: null
+00:00:00.50, start: 0.000000, bitrate: 320 kb/s
+  Stream #0:0: Audio: mp3 (mp3float), 44100 Hz, stereo, fltp, 320 kb/s
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: false | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Analog Stereo | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a9ad3d060)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Analog Stereo | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a9ad3db40)
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Analog Stereo | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a9ad3f480)
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Analog Stereo | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a9ad3fe60)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Digital Stereo (HDMI) | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a9ad407e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a9ad41180)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a9ad41d40)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a9ad43860)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a9ad45340)
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a96b64b20)
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[33m  WARN[97m qt.qpa.wayland.textinput[0m: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x7f2a81b6dd60 but 0x0 is focused
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a9ad4ff80)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a97260940)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a972613c0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a97261ca0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a96b6d900)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a738ecc20)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a738f6460)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a738f6ca0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a739004e0)
+[33m  WARN[97m qt.qpa.wayland.textinput[0m: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x7f2a9727c160 but 0x0 is focused
+[33m  WARN[97m qt.qpa.wayland.textinput[0m: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x7f2a9727b8c0 but 0x0 is focused
+[33m  WARN[97m qt.qpa.wayland.textinput[0m: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x7f2a9727e800 but 0x0 is focused
+[33m  WARN[97m qt.qpa.wayland.textinput[0m: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x7f2a9727c160 but 0x0 is focused
+[33m  WARN[97m qt.qpa.wayland.textinput[0m: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x7f2a97167e20 but 0x0 is focused
+[33m  WARN[97m qt.qpa.wayland.textinput[0m: virtual void QtWaylandClient::QWaylandTextInputv3::disableSurface(wl_surface*) Trying to disable 0x7f2a97258f60 but 0x0 is focused
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2ab4c0d2e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a9ad419e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a9ad43400)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a9ad43dc0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a9ad4d8c0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7f2a9ad4fce0)
+quickshell: The following argument was not expected: $
+Run with --help for more information.
+quickshell: The following argument was not expected: %
+Run with --help for more information.
+quickshell: The following argument was not expected: $
+Run with --help for more information.
+[32m  INFO[0m: Launching config: "/home/gustavo/.config/quickshell/shell.qml"
+[32m  INFO[0m: Shell ID: "8867f7412dd5c84aae18cd4d31e830ec" Path ID "8867f7412dd5c84aae18cd4d31e830ec"
+[32m  INFO[0m: Saving logs to "/run/user/1000/quickshell/by-id/58c1k2h3pt/log.qslog"
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Cantidad: 0
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[97m qt.multimedia.ffmpeg[0m: Using Qt multimedia with FFmpeg version n9.0.2 GPL version 3 or later
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: null
+[mp3 @ 0x7efc84c42000] Estimating duration from bitrate, this may be inaccurate
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: null
+Input #0, mp3, from '':
+  Metadata:
+    encoded_by      : LAME in FL Studio 2025
+    date            : 2026
+  Duration: 00:00:00.50, start: 0.000000, bitrate: 320 kb/s
+  Stream #0:0: Audio: mp3 (mp3float), 44100 Hz, stereo, fltp, 320 kb/s
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: false | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5736c60)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efccf60dcc0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb11a1de0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb11a1cc0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efccd3db460)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efccd3deb00)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efccd3db000)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efccd3db5e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efccd3db4e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efccd3de0a0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efccd3de820)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb2379be0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb2379f20)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb2379e40)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efccd443e00)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb11a1920)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb11a1ba0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb11a1de0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb2379ce0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb2379160)
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb11a1de0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb11a1de0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb11a1de0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb11a1de0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb11a1de0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb11a1de0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb11a1de0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb11a1de0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb11a1de0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb11a1de0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb11a1de0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[33m  WARN[97m scene[0m: @Bar.qml[68:-1]: Error: Cannot assign double to int
+[33m  WARN[97m scene[0m: @Bar.qml[68:-1]: Error: Cannot assign double to int
+[33m  WARN[97m scene[0m: @Bar.qml[68:-1]: Error: Cannot assign double to int
+[33m  WARN[97m scene[0m: @Bar.qml[68:-1]: Error: Cannot assign double to int
+[33m  WARN[97m scene[0m: @Bar.qml[68:-1]: Error: Cannot assign double to int
+[33m  WARN[97m scene[0m: @Bar.qml[68:-1]: Error: Cannot assign double to int
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb11a1de0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[33m  WARN[97m scene[0m: @Bar.qml[68:-1]: Error: Cannot assign double to int
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb11a1de0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb11a1de0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb11a1de0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efc7eca1800)
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efc7eca1800)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efc7eb1d9e0)
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efc7eca1800)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[33m  WARN[97m scene[0m: @Battery.qml[29:13]: Unable to assign [undefined] to QString
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efc7eca1800)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[33m  WARN[97m scene[0m: @Battery.qml[29:13]: Unable to assign [undefined] to QString
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efc7eca1800)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[33m  WARN[97m scene[0m: @Battery.qml[29:13]: Unable to assign [undefined] to QString
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efc7eca1800)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efc7eca1800)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[0m: Reloading configuration...
+[31m ERROR[0m: Failed to load configuration
+[31m ERROR[0m:   caused by @shell.qml[6:5]: Type Bar unavailable
+[31m ERROR[0m:   caused by @Bar.qml[58:13]: Expected token `{'
+[32m  INFO[0m: Reloading configuration...
+[31m ERROR[0m: Failed to load configuration
+[31m ERROR[0m:   caused by @shell.qml[6:5]: Type Bar unavailable
+[31m ERROR[0m:   caused by @Bar.qml[58:13]: Expected token `{'
+[32m  INFO[0m: Reloading configuration...
+[31m ERROR[0m: Failed to load configuration
+[31m ERROR[0m:   caused by @shell.qml[6:5]: Type Bar unavailable
+[31m ERROR[0m:   caused by @Bar.qml[58:13]: Expected token `{'
+[32m  INFO[0m: Reloading configuration...
+[31m ERROR[0m: Failed to load configuration
+[31m ERROR[0m:   caused by @shell.qml[6:5]: Type Bar unavailable
+[31m ERROR[0m:   caused by @Bar.qml[58:13]: Expected token `{'
+[32m  INFO[0m: Reloading configuration...
+[31m ERROR[0m: Failed to load configuration
+[31m ERROR[0m:   caused by @shell.qml[6:5]: Type Bar unavailable
+[31m ERROR[0m:   caused by @Bar.qml[58:13]: Expected token `{'
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efc7eca1800)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efccd3fe660)
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efccd3fe660)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[0m: Reloading configuration...
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5727d40)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57286e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb23c1640)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efccd3fe660)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb57269e0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcb5724ec0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: true | Audio: qs::service::pipewire::PwNodeAudioIface(0x7efcace84180)
+[34m DEBUG[97m qml[0m: Cantidad: 2
+[34m DEBUG[97m qml[0m: WiFi encontrado: wlo1
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[0m: Launching config: "/home/gustavo/.config/quickshell/shell.qml"
+[32m  INFO[0m: Shell ID: "8867f7412dd5c84aae18cd4d31e830ec" Path ID "8867f7412dd5c84aae18cd4d31e830ec"
+[32m  INFO[0m: Saving logs to "/run/user/1000/quickshell/by-id/4yu2q0k3pt/log.qslog"
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Wifi_mod at @Wifi_mod.qml[9:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Volume at @Volume.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[10:1]: Setting `height` is deprecated. Set `implicitHeight` instead.
+[33m  WARN[97m scene[0m: QML Battery at @Battery.qml[10:1]: Setting `width` is deprecated. Set `implicitWidth` instead.
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Cantidad: 0
+[32m  INFO[0m: Configuration Loaded
+[32m  INFO[97m qt.multimedia.ffmpeg[0m: Using Qt multimedia with FFmpeg version n9.0.2 GPL version 3 or later
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: null
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: null
+[mp3 @ 0x7fbf3163c000] Estimating duration from bitrate, this may be inaccurate
+Input #0, mp3, from '':
+  Metadata:
+    encoded_by      : LAME in FL Studio 2025
+    date            : 2026
+  Duration: 00:00:00.50, start: 0.000000, bitrate: 320 kb/s
+  Stream #0:0: Audio: mp3 (mp3float), 44100 Hz, stereo, fltp, 320 kb/s
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: BLE MIDI 1 | Ready: false | Audio: null
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf62b01ec0)
+[34m DEBUG[97m qml[0m: Nodo: Starship/Matisse HD Audio Controller Estéreo analógico | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf62b02a00)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf62b03360)
+[34m DEBUG[97m qml[0m: Nodo: DGM20 USB Microphone Estéreo analógico | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf62b03d20)
+[34m DEBUG[97m qml[0m: Nodo: GA106 High Definition Audio Controller Estéreo digital (HDMI) | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf62b066c0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf62b07080)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf62b07c60)
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: enp4s0
+[34m DEBUG[97m qml[0m: Dispositivo: wlo1
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf5f7e7560)
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: 0
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf62b09060)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf62b09380)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf62b07c60)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf62b07fe0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf62b09580)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf62b094c0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf62b090a0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf62b07ae0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf5f7e71c0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf62b07fa0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf5d2960c0)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf62b09720)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf62b09460)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf62b09580)
+[34m DEBUG[97m qml[0m: Nodo:  | Ready: false | Audio: qs::service::pipewire::PwNodeAudioIface(0x7fbf5e7aca20)
+[33m  WARN[0m: Hyprland event socket error: QLocalSocket::PeerClosedError
+[33m  WARN[0m: The Wayland connection broke. Did the Wayland compositor die?
