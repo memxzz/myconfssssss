@@ -1,33 +1,34 @@
 #!/bin/bash
 cd "$(dirname "$(readlink -f "$0")")"
 ####my cool and essential thingyssss
-sudo pacman -S git
-sudo pacman -S alacritty
-sudo pacman -S yay
-sudo pacman -S nano
-sudo pacman -S hyprpaper
-sudo pacman -S xdg-user-dirs
-sudo pacman -S fastfetch
+sudo pacman -S --disable-download-timeout git
+sudo pacman -S --disable-download-timeoutalacritty
+sudo pacman -S --disable-download-timeoutyay
+sudo pacman -S --disable-download-timeoutnano
+sudo pacman -S --disable-download-timeout hyprpaper
+sudo pacman -S --disable-download-timeout xdg-user-dirs
+sudo pacman -S --disable-download-timeout fastfetch
+sudo pacman -S --disable-download-timeout yay
 
-yay -S sherlock-launcher-bin
-sudo pacman -S nwg-look papirus-icon-theme
+yay -S --disable-download-timeout sherlock-launcher-bin
+sudo pacman -S --disable-download-timeout nwg-look papirus-icon-theme
 
 ####folders
 xdg-user-dirs-update
 
 ####libraries
 
-sudo pacman -S flatpak
-sudo pacman -S waybar
-sudo pacman -S swaync
-sudo pacman -S hyprshot
-sudi pacman -S xdg-user-dirs
-sudo pacman -S hyprcursor
-sudo pacman -S xdg-desktop-portal-hyprland
-sudo pacman -S quickshell
-sudo pacman -S network-manager-applet
-sudo pacman -S upower
-sudo pacman -S btop network-manager-applet blueman pipeware playerctl pamixer
+sudo pacman -S --disable-download-timeout flatpak
+sudo pacman -S --disable-download-timeout waybar
+sudo pacman -S --disable-download-timeout swaync
+sudo pacman -S --disable-download-timeout hyprshot
+sudi pacman -S --disable-download-timeout xdg-user-dirs
+sudo pacman -S --disable-download-timeout hyprcursor
+sudo pacman -S --disable-download-timeout xdg-desktop-portal-hyprland
+sudo pacman -S --disable-download-timeout quickshell
+sudo pacman -S --disable-download-timeout network-manager-applet
+sudo pacman -S --disable-download-timeout upower
+sudo pacman -S --disable-download-timeout btop network-manager-applet blueman pipeware playerctl pamixer
 ####wallpaper
 
 xdg-user-dirs
@@ -48,7 +49,7 @@ cp -r hypr ~/.config/gtk-3.0
 ####fonts
 
 ##nerd fonts
-sudo pacman -S nerd-fonts
+sudo pacman -S --disable-download-timeout nerd-fonts
 
 ####configssss
 
@@ -65,15 +66,15 @@ curl -sS https://starship.rs/install.sh | sh
 echo 'eval "$(starship init bash)"' >> ~/.bashrc
 
 starship preset nerd-font-symbols > ~/.config/starship.toml
-sudo pacman -S reflector
+sudo pacman -S --disable-download-timeout reflector
 sudo reflector --country Mexico,United_States --protocol https --latest 20 --sort rate --save /etc/pacman.d/mirrorlist
 ####apps
-sudo pacman -S discord
-sudo pacman -S blender
-sudo pacman -S nemo
+sudo pacman -S --disable-download-timeout discord
+sudo pacman -S --disable-download-timeout blender
+sudo pacman -S --disable-download-timeout nemo
 flatpak install flathub app.zen_browser.zen
 
 ####end
 
-sudo pacman -Syu
+sudo pacman -Syu --disable-download-timeout 
 yay -Syu
