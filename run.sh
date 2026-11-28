@@ -29,6 +29,13 @@ sudo pacman -S --disable-download-timeout quickshell
 sudo pacman -S --disable-download-timeout network-manager-applet
 sudo pacman -S --disable-download-timeout upower
 sudo pacman -S --disable-download-timeout btop network-manager-applet blueman pipeware playerctl pamixer
+
+cd ~
+sudo pacman -S --needed git base-devel
+git clone https://aur.archlinux.org/yay.git
+cd yay
+makepkg -si
+cd ~
 ####wallpaper
 
 xdg-user-dirs
