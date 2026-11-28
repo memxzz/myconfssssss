@@ -27,12 +27,7 @@ hl.monitor({
     position = "1920x380",
     scale    = "1.5",
 })
-hl.monitor({
-    output   = "eDP-1",
-    mode     = "1920x1080@60",
-    position = "1920x380",
-    scale    = "1.5",
-})
+
 hl.workspace_rule({ workspace = "1", monitor = "DP-3", default = true })
 hl.workspace_rule({ workspace = "2", monitor = "HDMI-A-1", default = true })
 ---------------------
@@ -55,8 +50,10 @@ local menu        = "sherlock"
 -- Or execute your favorite apps at launch like this:
 --
 hl.on("hyprland.start", function () 
-  hl.exec_cmd("waybar & hyprpaper")
+  hl.exec_cmd("quickshell & hyprpaper")
   hl.exec_cmd("exec swaync")
+  hl.exec_cmd("nm-applet --sm-disable")
+  hl.exec_cmd("systemctl --user start hyprpolkitagent")
 end)
 
 
@@ -240,7 +237,7 @@ hl.config({
         sensitivity = -0.7, -- -1.0 - 1.0, 0 means no modification.
         accel_profile = "flat",
         touchpad = {
-            natural_scroll = true,
+            natural_scroll = false,
         },
     },
 })

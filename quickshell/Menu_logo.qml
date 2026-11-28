@@ -67,6 +67,15 @@ PopupWindow {
             action: function(){
                 log_out.running = true
             }
+        },
+        {
+            id: 2,
+            name: "Reboot",
+            ico: "󰝳",
+            icoColor: '#c823ff',
+            action: function(){
+                reboot.running = true
+            }
         }
     ]
     Process{
@@ -77,6 +86,11 @@ PopupWindow {
         stdout: StdioCollector {
             onStreamFinished: _KERNEL = this.text
         }
+    }
+    Process{
+        id: reboot
+        command: ["sh", "-c", "reboot"]
+        running: false
     }
     Process{
         id: dstroName_get
@@ -154,7 +168,7 @@ PopupWindow {
                 height: 50
                 x: 20 + modelData.id * 220
                 y: 370
-                color: '#2a2a2e'
+                color: mArea.hovered ? '#606069' : '#2a2a2e'
                 
                 property var _Ico: '<span style="color:' + modelData.icoColor + '; font-size:38px; vertical-align:middle;">' + modelData.ico + '</span> '
 
@@ -181,7 +195,11 @@ PopupWindow {
                         anchors.verticalCenter: parent.verticalCenter
                     }
                 }
+                HoverHandler {
+                    id: mArea
+                }
                 MouseArea{
+                    
                     anchors.fill: parent
                     onClicked: modelData.action()
                     hoverEnabled: true

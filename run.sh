@@ -21,6 +21,7 @@ sudo pacman -S flatpak
 sudo pacman -S waybar
 sudo pacman -S swaync
 sudo pacman -S hyprshot
+sudi pacman -S xdg-user-dirs
 sudo pacman -S hyprcursor
 sudo pacman -S xdg-desktop-portal-hyprland
 sudo pacman -S quickshell
@@ -28,6 +29,8 @@ sudo pacman -S network-manager-applet
 sudo pacman -S upower
 sudo pacman -S btop network-manager-applet blueman pipeware playerctl pamixer
 ####wallpaper
+
+xdg-user-dirs
 cp -r background ~/Pictures
 
 
@@ -62,7 +65,8 @@ curl -sS https://starship.rs/install.sh | sh
 echo 'eval "$(starship init bash)"' >> ~/.bashrc
 
 starship preset nerd-font-symbols > ~/.config/starship.toml
-
+sudo pacman -S reflector
+sudo reflector --country Mexico,United_States --protocol https --latest 20 --sort rate --save /etc/pacman.d/mirrorlist
 ####apps
 sudo pacman -S discord
 sudo pacman -S blender
